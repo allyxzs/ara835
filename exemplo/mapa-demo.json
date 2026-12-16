@@ -1,0 +1,12 @@
+{
+  "titulo": "Vila do Farol",
+  "pontos": [
+    {"nome": "Praça da Matriz", "x": 22, "y": 38, "tipo": "marco"},
+    {"nome": "Mercado Velho", "x": 38, "y": 55, "tipo": "comida"},
+    {"nome": "Ponte de Pedra", "x": 55, "y": 68, "tipo": "agua"},
+    {"nome": "Mirante do Vento", "x": 72, "y": 30, "tipo": "mirante"},
+    {"nome": "Farol", "x": 88, "y": 18, "tipo": "marco"},
+    {"nome": "Pousada da Figueira", "x": 30, "y": 78, "tipo": "hospedagem"}
+  ],
+  "rota": ["Praça da Matriz", "Mercado Velho", "Ponte de Pedra", "Mirante do Vento", "Farol"]
+}
