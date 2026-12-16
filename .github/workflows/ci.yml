@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Demo, mapa do exemplo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara835
+          ./bin/ara835 demo
+          ./bin/ara835 mapa exemplo/mapa-demo.json /tmp/mapa-835.svg
+          ./bin/ara835 grafico /tmp/grafico-835.svg
+          diff assets/grafico.svg /tmp/grafico-835.svg
