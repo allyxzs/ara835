@@ -1,0 +1,18 @@
+[package]
+name = "ara835"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 835 Mapas Ilustrados — mapas desenhados locais em Rust, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara835"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara835"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
