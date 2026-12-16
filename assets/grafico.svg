@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#f3e5bd"/>
+<text x="380" y="42" font-family="Georgia,serif" font-size="22" fill="#4c3a17" text-anchor="middle">Trilha da Vila do Farol — km por trecho</text>
+<text x="36" y="96" font-family="Georgia,serif" font-size="14" fill="#5c471f">Praça da Matriz → Mercado Velho</text>
+<rect x="36" y="104" width="240.8" height="24" fill="#b23a2e"/>
+<text x="289" y="121" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#4c3a17">2.80 km</text>
+<text x="36" y="174" font-family="Georgia,serif" font-size="14" fill="#5c471f">Mercado Velho → Ponte de Pedra</text>
+<rect x="36" y="182" width="221.0" height="24" fill="#b23a2e"/>
+<text x="269" y="199" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#4c3a17">2.57 km</text>
+<text x="36" y="252" font-family="Georgia,serif" font-size="14" fill="#5c471f">Ponte de Pedra → Mirante do Vento</text>
+<rect x="36" y="260" width="430.0" height="24" fill="#b23a2e"/>
+<text x="478" y="277" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#4c3a17">5.00 km</text>
+<text x="36" y="330" font-family="Georgia,serif" font-size="14" fill="#5c471f">Mirante do Vento → Farol</text>
+<rect x="36" y="338" width="206.4" height="24" fill="#b23a2e"/>
+<text x="254" y="355" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#4c3a17">2.40 km</text>
+<text x="380" y="402" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#8a6a35" text-anchor="middle">escala ilustrada: 100 unidades do mapa = 12 km · ARA 835</text>
+</svg>
